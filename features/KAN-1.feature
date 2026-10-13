@@ -3,7 +3,7 @@ Feature:
 
   Scenario:
     As an engineer
-    I want this shit to work
+    I want this to work
     Yay, this works! d
     Does it work?! xx
     yes = ok
